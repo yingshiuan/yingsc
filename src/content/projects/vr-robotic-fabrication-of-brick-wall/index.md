@@ -11,12 +11,12 @@ domains:
 stack:
   - Python
   - SteamVR/OpenVR
-  - Rhino / Grasshopper
+  - Rhino/Grasshopper
   - UR10
   - HTC VIVE
 
 created: 2023-12-02
-category: 'AR/VR'
+category: 'Robotics'
 tags: ['HTC VIVE', 'Robotic Fabrication', 'On-site']
 image: './brickwall.jpg'
 hoverImage: './brickwall.webp'
@@ -30,7 +30,7 @@ credit: 'CCC Lab, Tamkang University'
 creditLink: 'https://vimeo.com/digitalaieou'
 tools:
   [
-    'Rhino / Grasshopper', 'Python', 'SteamVR/OpenVR', 'Rhino / Grasshopper', 'Universal Robot 10', 'HTC VIVE'
+    'Rhino/Grasshopper', 'Python', 'SteamVR/OpenVR', 'Universal Robot 10', 'HTC VIVE'
   ]
 focus:
   [
@@ -39,7 +39,7 @@ focus:
     'Digital-to-Physical Workflow',
     'Computational Design',
   ]
-activities: 'I was responsible for completing the development of the robotic system and fabricating the brick walls on site.'
+activities: "I developed the on-site workflow for our team's robotic system: VIVE tracking, robot positioning, 1,430 bricks on a live construction site."
 ---
 
 <div class="contentSection">
@@ -86,6 +86,16 @@ HTC VIVE tracking was used to collect real-time positional data. Using Rhino3D, 
 The VIVE Tracker provided relative coordinates between the UR10 and a reference block. This data allowed us to simulate and execute the fabrication process: each cycle placed 80–120 bricks within 1–2 hours, ensuring the UR10 avoided collisions. Once an area was completed, the robot was repositioned to continue the build.
 
 ![vr-vive-brick-wall-simulation-2](./simulation_2.jpg)
+
+</div>
+
+<div class="contentSection">
+
+## My Part: Making It Work on Site
+
+**The robotic system was our team's. The researcher before me built its core, we worked on the VIVE integration together, and I developed the on-site workflow on top of it.** The design model carried the wall's information, and the system laid the bricks from it. My job was to make it hold inside a building under construction, where the arm could reach only a fraction of the wall and had to be moved, section by section.
+
+**Every move was checked before the next brick.** I decided where the robot stood each time, so the next section was within reach. The error came from three places: variation in the bricks' size, the glue between them, and each move of the robot to the next section. The first two come with the material; the third was mine to control. After every move, I re-registered the robot against the wall with the VIVE trackers, checked it against the last bricks already laid, and checked the next section in the simulation before the robot placed new ones, so an error from one section never carried into the next.
 
 </div>
 
