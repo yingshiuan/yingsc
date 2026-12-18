@@ -3,7 +3,7 @@ title: 'Homepage Intro'
 greeting: ''
 name: 'Ying-Shiuan Chen'
 role: 'Product Engineer'
-intro: 'I find the problem behind the brief, then build what solves it — design, frontend, and AI, end to end.'
+intro: 'I start from how people will actually use a technology, then design and build the layer that lets them, end to end — for the web, devices, or AI.'
 description: 'Architect by training. The work has users — a scheduling system a Zürich language school runs on, an online menu guests filter on their phones, and a script-visualisation platform piloted with The Walt Disney Studios stakeholders.'
 skills:
   - 'Product Engineering'
