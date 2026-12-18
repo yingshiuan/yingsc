@@ -2,6 +2,7 @@
 title: 'Swissrider'
 subtitle: ''
 featured: false
+hidden: true
 type: 'Professional'
 created: 2023-12-01
 domains:
